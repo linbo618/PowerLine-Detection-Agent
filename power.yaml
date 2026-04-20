@@ -1,0 +1,11 @@
+# 数据集路径
+path: ./datasets/power_data
+train: images/train
+val: images/val
+
+# 类别数量
+nc: 4
+
+# 直接写中文！
+# 顺序一定要对应 ID 0, 1, 2, 3
+names: ['轻微覆冰', '严重覆冰', 'ShanHuo', 'YanWu']
